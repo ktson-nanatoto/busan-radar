@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-03T22:01:50",
+  "updatedAt": "2026-12-04T11:28:55",
   "apts": [
     {
       "hash": "gzg4e",
       "name": "일광더에스",
       "regionName": "부산광역시 기장군 일광읍 이천리",
       "viewCount": 69926,
-      "alarmCount": 1166,
+      "alarmCount": 1167,
       "status": 2,
       "dateText": "특별공급",
       "dDayText": "D-3",
@@ -20,7 +20,7 @@
       "name": "연산역수자인센트리오",
       "regionName": "부산광역시 연제구 연산동",
       "viewCount": 48774,
-      "alarmCount": 456,
+      "alarmCount": 455,
       "status": 3,
       "dateText": "당첨자 발표",
       "dDayText": "D-4",
@@ -34,7 +34,7 @@
       "name": "호반써밋초량",
       "regionName": "부산광역시 동구 초량동",
       "viewCount": 85309,
-      "alarmCount": 1241,
+      "alarmCount": 1242,
       "status": 3,
       "dateText": "계약시작",
       "dDayText": "D-10",
@@ -48,7 +48,7 @@
       "name": "대신해모로클래시움",
       "regionName": "부산광역시 서구 서대신동3가",
       "viewCount": 100902,
-      "alarmCount": 2604,
+      "alarmCount": 2603,
       "status": 1,
       "dateText": "2026년 12월",
       "dDayText": "분양예정",
@@ -62,7 +62,7 @@
       "name": "괴정역푸르지오더센트럴",
       "regionName": "부산광역시 사하구 괴정동",
       "viewCount": 30358,
-      "alarmCount": 488,
+      "alarmCount": 490,
       "status": 1,
       "dateText": "2026년 12월",
       "dDayText": "분양예정",
@@ -76,7 +76,7 @@
       "name": "부산온천2차가로주택정비사업",
       "regionName": "부산광역시 동래구 온천동",
       "viewCount": 323985,
-      "alarmCount": 14482,
+      "alarmCount": 14485,
       "status": 1,
       "dateText": "2026년 12월",
       "dDayText": "분양예정",
@@ -87,10 +87,10 @@
       "lat": 35.1986215514386,
       "lng": 129.065193277832,
       "moveInDates": [
-        "2028년 7월",
         "2026년 12월",
+        "2027년 1월",
         "2029년 12월",
-        "2027년 1월"
+        "2028년 7월"
       ],
       "reviewCount": 57,
       "recentReviews": [
@@ -117,7 +117,7 @@
       "name": "e편한세상센텀리버루체",
       "regionName": "부산광역시 해운대구 반여동",
       "viewCount": 80117,
-      "alarmCount": 3129,
+      "alarmCount": 3132,
       "status": 1,
       "dateText": "2026년 12월",
       "dDayText": "분양예정",
@@ -131,7 +131,7 @@
       "name": "대연역가로주택정비사업",
       "regionName": "부산광역시 남구 대연동",
       "viewCount": 18806,
-      "alarmCount": 326,
+      "alarmCount": 327,
       "status": 1,
       "dateText": "2026년 12월",
       "dDayText": "분양예정",
@@ -145,7 +145,7 @@
       "name": "시민공원비스타동원2차",
       "regionName": "부산광역시 부산진구 부암동",
       "viewCount": 26452,
-      "alarmCount": 715,
+      "alarmCount": 716,
       "status": 1,
       "dateText": "2026년",
       "dDayText": "분양예정",
@@ -173,7 +173,7 @@
       "name": "거제2지역주택조합",
       "regionName": "부산광역시 연제구 거제동",
       "viewCount": 66797,
-      "alarmCount": 1642,
+      "alarmCount": 1644,
       "status": 1,
       "dateText": "2027년 2월",
       "dDayText": "분양예정",
@@ -187,7 +187,7 @@
       "name": "가야1구역재개발정비사업",
       "regionName": "부산광역시 부산진구 가야동",
       "viewCount": 95437,
-      "alarmCount": 1770,
+      "alarmCount": 1771,
       "status": 1,
       "dateText": "2027년 1분기",
       "dDayText": "분양예정",
@@ -197,11 +197,25 @@
       "firstApplyDate": null
     },
     {
+      "hash": "htnb8",
+      "name": "부산덕포역공동주택",
+      "regionName": "부산광역시 사상구 덕포동",
+      "viewCount": 28,
+      "alarmCount": 1,
+      "status": 1,
+      "dateText": "2027년 4월 30일",
+      "dDayText": "분양예정",
+      "apt2youId": null,
+      "competition": null,
+      "offerDate": "2027-04-29",
+      "firstApplyDate": null
+    },
+    {
       "hash": "gOvc9",
       "name": "에코델타시티공동주택용지32BL",
       "regionName": "부산광역시 강서구 대저2동",
       "viewCount": 15692,
-      "alarmCount": 281,
+      "alarmCount": 282,
       "status": 1,
       "dateText": "2027년 10월",
       "dDayText": "분양예정",
@@ -215,7 +229,7 @@
       "name": "부산명지지구B15블록예미지",
       "regionName": "부산광역시 강서구 명지동",
       "viewCount": 114,
-      "alarmCount": 2,
+      "alarmCount": 3,
       "status": 1,
       "dateText": "2027년",
       "dDayText": "분양예정",
@@ -229,7 +243,7 @@
       "name": "해운대중동동원로얄듀크",
       "regionName": "부산광역시 해운대구 중동",
       "viewCount": 496581,
-      "alarmCount": 31814,
+      "alarmCount": 31817,
       "status": 1,
       "dateText": "2027년",
       "dDayText": "분양예정",
@@ -240,9 +254,9 @@
       "lat": 35.1666833502971,
       "lng": 129.16876188899343,
       "moveInDates": [
-        "2028년 7월",
         "2028년 10월",
-        "2029년 4월"
+        "2029년 4월",
+        "2028년 7월"
       ],
       "reviewCount": 67,
       "recentReviews": [
@@ -283,7 +297,7 @@
       "name": "범천1-1구역",
       "regionName": "부산광역시 부산진구 범천동",
       "viewCount": 191136,
-      "alarmCount": 5443,
+      "alarmCount": 5444,
       "status": 1,
       "dateText": "2027년",
       "dDayText": "분양예정",
@@ -294,16 +308,16 @@
       "lat": 35.1473134465248,
       "lng": 129.05924810527,
       "moveInDates": [
+        "2029년 6월",
         "2031년 3월",
-        "2027년 8월",
-        "2029년 6월"
+        "2027년 8월"
       ],
       "reviewCount": 67,
       "recentReviews": [
         {
           "name": "아이럽부산",
           "content": "관심있게 보는곳인데 분양가 9억은 무조건 넘겠죠? ㅜ",
-          "up": 0
+          "up": 1
         },
         {
           "name": "임장기록",
@@ -323,7 +337,7 @@
       "name": "문현3구역재개발",
       "regionName": "부산광역시 남구 문현동",
       "viewCount": 130846,
-      "alarmCount": 4059,
+      "alarmCount": 4060,
       "status": 1,
       "dateText": "2027년",
       "dDayText": "분양예정",
@@ -363,7 +377,7 @@
       "name": "부산명지2지구B12블록예미지",
       "regionName": "부산광역시 강서구 명지동",
       "viewCount": 80566,
-      "alarmCount": 1456,
+      "alarmCount": 1457,
       "status": 1,
       "dateText": "2027년",
       "dDayText": "분양예정",
@@ -405,7 +419,7 @@
       "name": "래미안마크더스위트",
       "regionName": "부산광역시 동래구 명륜동",
       "viewCount": 113064,
-      "alarmCount": 2563,
+      "alarmCount": 2569,
       "status": 1,
       "dateText": "2027년",
       "dDayText": "분양예정",
@@ -433,7 +447,7 @@
       "name": "부산외대부지공동주택",
       "regionName": "부산광역시 남구 우암동",
       "viewCount": 6113,
-      "alarmCount": 82,
+      "alarmCount": 83,
       "status": 1,
       "dateText": "2027년",
       "dDayText": "분양예정",
@@ -447,7 +461,7 @@
       "name": "거제역동원로얄듀크",
       "regionName": "부산광역시 연제구 거제동",
       "viewCount": 500042,
-      "alarmCount": 30949,
+      "alarmCount": 30951,
       "status": 1,
       "dateText": "년미정",
       "dDayText": "분양예정 (분양시기 미정)",
@@ -458,9 +472,9 @@
       "lat": 35.1915543631385,
       "lng": 129.06742941297,
       "moveInDates": [
+        "2029년 3월",
         "2030년 9월",
-        "2029년 11월",
-        "2029년 3월"
+        "2029년 11월"
       ],
       "reviewCount": 106,
       "recentReviews": [
@@ -498,9 +512,9 @@
       "lat": 35.1666833502971,
       "lng": 129.16876188899343,
       "moveInDates": [
-        "2028년 7월",
         "2028년 10월",
-        "2029년 4월"
+        "2029년 4월",
+        "2028년 7월"
       ],
       "reviewCount": 79,
       "recentReviews": [
@@ -552,9 +566,9 @@
       "lat": 35.1640321323598,
       "lng": 129.059441356112,
       "moveInDates": [
-        "2027년 8월",
         "2028년 1월",
-        "2029년 6월"
+        "2029년 6월",
+        "2027년 8월"
       ],
       "reviewCount": 6,
       "recentReviews": [
@@ -592,9 +606,9 @@
       "lat": 35.1459205441501,
       "lng": 129.066743786541,
       "moveInDates": [
-        "2031년 3월",
         "2028년 1월",
-        "2029년 6월"
+        "2029년 6월",
+        "2031년 3월"
       ],
       "reviewCount": 18,
       "recentReviews": [
@@ -674,8 +688,8 @@
       "lat": 35.1420150673392,
       "lng": 129.107838322896,
       "moveInDates": [
-        "2027년 8월",
-        "2029년 6월"
+        "2029년 6월",
+        "2027년 8월"
       ],
       "reviewCount": 102,
       "recentReviews": [
@@ -695,7 +709,23 @@
           "up": 5
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "부산 삼익비치 재건축, 조합원 분양신청에 '전자 관리' 시스템 도입",
+          "press": "한국경제",
+          "url": "https://n.news.naver.com/mnews/article/015/0005322797"
+        },
+        {
+          "title": "부산 삼익비치, 3060가구 '1 대 1 재건축'",
+          "press": "한국경제",
+          "url": "https://n.news.naver.com/mnews/article/015/0005307235"
+        },
+        {
+          "title": "삼익비치 재건축, 온라인총회로 속도 낸다 김인환 조합장 연임 '압도적 지지'",
+          "press": "이코노미스트",
+          "url": "https://n.news.naver.com/mnews/article/243/0000096261"
+        }
+      ]
     },
     {
       "hash": "fzU1a",
@@ -814,7 +844,7 @@
       "name": "하단드림",
       "regionName": "부산광역시 사하구 하단동",
       "viewCount": 21844,
-      "alarmCount": 303,
+      "alarmCount": 304,
       "status": 1,
       "dateText": "년미정",
       "dDayText": "분양예정 (분양시기 미정)",
@@ -870,7 +900,7 @@
       "name": "시민공원촉진1구역",
       "regionName": "부산광역시 부산진구 부암동",
       "viewCount": 94375,
-      "alarmCount": 3105,
+      "alarmCount": 3106,
       "status": 1,
       "dateText": "년미정",
       "dDayText": "분양예정 (분양시기 미정)",
@@ -912,7 +942,7 @@
       "name": "시민공원촉진3구역",
       "regionName": "부산광역시 부산진구 범전동",
       "viewCount": 124378,
-      "alarmCount": 3530,
+      "alarmCount": 3532,
       "status": 1,
       "dateText": "년미정",
       "dDayText": "분양예정 (분양시기 미정)",
@@ -923,9 +953,9 @@
       "lat": 35.1625594501813,
       "lng": 129.062946515635,
       "moveInDates": [
-        "2031년 3월",
+        "2027년 2월",
         "2028년 1월",
-        "2027년 2월"
+        "2031년 3월"
       ],
       "reviewCount": 44,
       "recentReviews": [
@@ -945,7 +975,13 @@
           "up": 7
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "빅4 건설 주택사업 1000명대 감원 매출 비중도",
+          "press": "동행미디어 시대",
+          "url": "https://n.news.naver.com/mnews/article/417/0001157019"
+        }
+      ]
     },
     {
       "hash": "gAr52",
@@ -966,7 +1002,7 @@
       "name": "명지지구B-14",
       "regionName": "부산광역시 강서구 명지동",
       "viewCount": 72271,
-      "alarmCount": 987,
+      "alarmCount": 988,
       "status": 1,
       "dateText": "년미정",
       "dDayText": "분양예정 (분양시기 미정)",
@@ -1008,7 +1044,7 @@
       "name": "시민공원촉진2-1구역",
       "regionName": "부산광역시 부산진구 범전동",
       "viewCount": 55256,
-      "alarmCount": 1870,
+      "alarmCount": 1871,
       "status": 1,
       "dateText": "년미정",
       "dDayText": "분양예정 (분양시기 미정)",
@@ -1036,7 +1072,7 @@
       "name": "수안1재건축",
       "regionName": "부산광역시 동래구 수안동",
       "viewCount": 33978,
-      "alarmCount": 543,
+      "alarmCount": 544,
       "status": 1,
       "dateText": "년미정",
       "dDayText": "분양예정 (분양시기 미정)",
@@ -1078,7 +1114,7 @@
       "name": "부산서면서희스타힐스",
       "regionName": "부산광역시 부산진구 전포동",
       "viewCount": 24102,
-      "alarmCount": 362,
+      "alarmCount": 363,
       "status": 1,
       "dateText": "년미정",
       "dDayText": "분양예정 (분양시기 미정)",
@@ -1204,7 +1240,7 @@
       "name": "수안동반도보라맨션재건축",
       "regionName": "부산광역시 동래구 수안동",
       "viewCount": 1321,
-      "alarmCount": 13,
+      "alarmCount": 14,
       "status": 1,
       "dateText": "년미정",
       "dDayText": "분양예정 (분양시기 미정)",
